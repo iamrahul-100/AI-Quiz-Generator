@@ -1,0 +1,232 @@
+{
+    "rahul1thomas96.78@gmail.com": [
+        {
+            "id": "d760c17f-908f-4393-9a65-f97cf0b9abd3",
+            "title": "sample_test.pdf",
+            "created_at": "2026-08-31T13:55:19.417368",
+            "questions": [
+                {
+                    "question": "Who created the Python programming language?",
+                    "options": [
+                        "Guido van Rossum",
+                        "Bjarne Stroustrup",
+                        "James Gosling",
+                        "Dennis Ritchie"
+                    ],
+                    "correctAnswer": "Guido van Rossum"
+                },
+                {
+                    "question": "Which programming paradigm is NOT supported by Python?",
+                    "options": [
+                        "Procedural",
+                        "Object-oriented",
+                        "Functional",
+                        "Logic"
+                    ],
+                    "correctAnswer": "Logic"
+                },
+                {
+                    "question": "What phrase is used to describe Python's extensive standard library?",
+                    "options": [
+                        "\"batteries included\"",
+                        "\"standard pack\"",
+                        "\"core modules\"",
+                        "\"built-in suite\""
+                    ],
+                    "correctAnswer": "\"batteries included\""
+                },
+                {
+                    "question": "Which of the following built-in data types in Python is immutable?",
+                    "options": [
+                        "List",
+                        "Dictionary",
+                        "Set",
+                        "Tuple"
+                    ],
+                    "correctAnswer": "Tuple"
+                },
+                {
+                    "question": "How does Python define code blocks?",
+                    "options": [
+                        "Using curly braces {}",
+                        "Using indentation",
+                        "Using keywords begin/end",
+                        "Using semicolons"
+                    ],
+                    "correctAnswer": "Using indentation"
+                }
+            ]
+        },
+        {
+            "id": "ac55fa4a-cdc1-4882-819a-4edb3b887309",
+            "title": "sample_test.pdf",
+            "created_at": "2026-08-31T13:50:47.910001",
+            "questions": [
+                {
+                    "question": "Who created Python?",
+                    "options": [
+                        "Guido van Rossum",
+                        "Bjarne Stroustrup",
+                        "James Gosling",
+                        "Dennis Ritchie"
+                    ],
+                    "correctAnswer": "Guido van Rossum"
+                },
+                {
+                    "question": "In what year was Python first released?",
+                    "options": [
+                        "1989",
+                        "1991",
+                        "1995",
+                        "2000"
+                    ],
+                    "correctAnswer": "1991"
+                },
+                {
+                    "question": "Which of the following is NOT a built-in data type mentioned in the text?",
+                    "options": [
+                        "List",
+                        "Tuple",
+                        "Array",
+                        "Dictionary"
+                    ],
+                    "correctAnswer": "Array"
+                },
+                {
+                    "question": "How does Python define code blocks?",
+                    "options": [
+                        "Using curly braces",
+                        "Using indentation",
+                        "Using keywords begin/end",
+                        "Using semicolons"
+                    ],
+                    "correctAnswer": "Using indentation"
+                },
+                {
+                    "question": "What keyword is used to define a function in Python?",
+                    "options": [
+                        "function",
+                        "def",
+                        "lambda",
+                        "func"
+                    ],
+                    "correctAnswer": "def"
+                }
+            ]
+        },
+        {
+            "id": "6a900026-9db6-46fd-a4aa-1d96e1dbee78",
+            "title": "sample_test.pdf",
+            "created_at": "2026-08-31T13:48:08.206289",
+            "questions": [
+                {
+                    "question": "Who created the Python programming language?",
+                    "options": [
+                        "Guido van Rossum",
+                        "Bjarne Stroustrup",
+                        "James Gosling",
+                        "Dennis Ritchie"
+                    ],
+                    "correctAnswer": "Guido van Rossum"
+                },
+                {
+                    "question": "Which programming paradigm is NOT supported by Python?",
+                    "options": [
+                        "Procedural programming",
+                        "Object-oriented programming",
+                        "Functional programming",
+                        "Logic programming"
+                    ],
+                    "correctAnswer": "Logic programming"
+                },
+                {
+                    "question": "What does it mean that Python is dynamically typed?",
+                    "options": [
+                        "Variable types are checked at compile time",
+                        "Variable types are determined at runtime",
+                        "Variables must be declared with an explicit type",
+                        "Variable types cannot change after assignment"
+                    ],
+                    "correctAnswer": "Variable types are determined at runtime"
+                },
+                {
+                    "question": "Which of the following built\u2011in data types in Python is immutable?",
+                    "options": [
+                        "List",
+                        "Dictionary",
+                        "Set",
+                        "Tuple"
+                    ],
+                    "correctAnswer": "Tuple"
+                },
+                {
+                    "question": "How does Python define code blocks such as the body of an if statement or a loop?",
+                    "options": [
+                        "Using curly braces {}",
+                        "Using indentation",
+                        "Using the keywords begin and end",
+                        "Using semicolons"
+                    ],
+                    "correctAnswer": "Using indentation"
+                }
+            ]
+        },
+        {
+            "id": "22cf35c3-5663-4252-973d-076ed9cc476e",
+            "title": "sample_test.pdf",
+            "created_at": "2026-08-31T13:43:03.871920",
+            "questions": [
+                {
+                    "question": "Who created Python and in which year was it first released?",
+                    "options": [
+                        "Guido van Rossum, 1991",
+                        "James Gosling, 1995",
+                        "Bjarne Stroustrup, 1985",
+                        "Dennis Ritchie, 1972"
+                    ],
+                    "correctAnswer": "Guido van Rossum, 1991"
+                },
+                {
+                    "question": "Which programming paradigm is NOT supported by Python?",
+                    "options": [
+                        "Procedural programming",
+                        "Object-oriented programming",
+                        "Functional programming",
+                        "Logic programming"
+                    ],
+                    "correctAnswer": "Logic programming"
+                },
+                {
+                    "question": "What phrase is used to describe Python's extensive standard library?",
+                    "options": [
+                        "\"batteries included\" philosophy",
+                        "\"core modules\" concept",
+                        "\"built-in suite\" approach",
+                        "\"standard pack\" model"
+                    ],
+                    "correctAnswer": "\"batteries included\" philosophy"
+                },
+                {
+                    "question": "Which of the following Python data types is immutable?",
+                    "options": [
+                        "List",
+                        "Dictionary",
+                        "Set",
+                        "Tuple"
+                    ],
+                    "correctAnswer": "Tuple"
+                },
+                {
+                    "question": "How does Python define code blocks?",
+                    "options": [
+                        "Using curly braces {}",
+                        "By indentation",
+                        "With begin/end keywords",
+                        "Through semicolons"
+                    ],
+                    "correctAnswer": "By indentation"
+                }
+            ]
+        }
+    ]
+}
